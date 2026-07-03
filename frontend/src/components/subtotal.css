@@ -1,0 +1,78 @@
+/* frontend/src/components/Subtotal.css */
+.subtotal {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 300px;
+  height: auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+
+.subtotal__shippingNotice {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 12px;
+  color: #067d62;
+  line-height: 1.3;
+  margin-bottom: 15px;
+}
+
+.subtotal__checkCircle {
+  background-color: #067d62;
+  color: white;
+  border-radius: 50%;
+  width: 14px;
+  height: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 9px;
+  font-weight: bold;
+}
+
+.subtotal__title {
+  font-size: 18px;
+  color: #0f1111;
+  margin-bottom: 10px;
+}
+
+.subtotal__gift {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #0f1111;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.subtotal__gift input {
+  cursor: pointer;
+}
+
+.subtotal__btn {
+  background: #ffd814;
+  border-radius: 8px;
+  width: 100%;
+  height: 35px;
+  border: 1px solid #fcd200;
+  color: #0f1111;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.1s ease;
+}
+
+.subtotal__btn:hover {
+  background: #f7ca00;
+}
+
+.subtotal__btn:disabled {
+  background-color: #f0f2f2;
+  border-color: #d5d9d9;
+  color: #888c8c;
+  cursor: not-allowed;
+}

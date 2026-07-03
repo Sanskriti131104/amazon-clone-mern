@@ -1,0 +1,121 @@
+/* frontend/src/components/ProductList.css */
+.productList {
+  padding: 20px;
+  background-color: #eaeded;
+  min-height: 100vh;
+}
+
+.productList__topFilterBar {
+  background-color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  border: 1px solid #d5d9d9;
+}
+
+.productList__searchContainer > input {
+  padding: 6px 12px;
+  border: 1px solid #a6a6a6;
+  border-radius: 4px 0 0 4px;
+  width: 250px;
+  outline: none;
+}
+
+.productList__searchContainer > button {
+  padding: 6px 15px;
+  background-color: #ffd814;
+  border: 1px solid #fcd200;
+  border-radius: 0 4px 4px 0;
+  cursor: not-allowed;
+}
+
+.productList__sortContainer select {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #d5d9d9;
+  background-color: #f0f2f2;
+}
+
+.productList__mainSection {
+  display: flex;
+  gap: 20px;
+}
+
+.productList__sidebar {
+  width: 220px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #d5d9d9;
+  height: max-content;
+  flex-shrink: 0;
+}
+
+.productList__sidebar h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f1111;
+  margin-bottom: 10px;
+  margin-top: 15px;
+}
+
+.productList__sidebar h3:first-of-type {
+  margin-top: 0;
+}
+
+.productList__sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.productList__sidebar li {
+  font-size: 13px;
+  color: #111;
+  padding: 4px 0;
+  cursor: pointer;
+}
+
+.productList__sidebar li:hover {
+  color: #c45500;
+}
+
+.productList__sidebar li.active {
+  font-weight: 700;
+  color: #0f1111;
+}
+
+.productList__grid {
+  flex-grow: 1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Responsive Structural Breakpoints for the Grid Matrix */
+@media (max-width: 1200px) {
+  .productList__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .productList__mainSection {
+    flex-direction: column;
+  }
+  .productList__sidebar {
+    width: auto;
+  }
+  .productList__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .productList__grid {
+    grid-template-columns: 1fr;
+  }
+}

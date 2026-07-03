@@ -1,0 +1,106 @@
+/* frontend/src/components/CheckoutForm.css */
+.checkoutForm {
+  background-color: #eaeded;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+.checkoutForm__container {
+  display: flex;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.checkoutForm__left {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.checkoutForm__section {
+  background: white;
+  padding: 20px;
+  border: 1px solid #d5d9d9;
+  border-radius: 8px;
+}
+.checkoutForm__heading {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+.checkoutForm__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.checkoutForm__inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.checkoutForm__inputGroup.fullWidth {
+  grid-column: span 2;
+}
+.checkoutForm__inputGroup label {
+  font-size: 12px;
+  font-weight: bold;
+}
+.checkoutForm__inputGroup input, .checkoutForm__inputGroup select {
+  padding: 8px;
+  border: 1px solid #888c8c;
+  border-radius: 3px;
+}
+.checkoutForm__radioLabel {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid #d5d9d9;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+.checkoutForm__radioLabel.active {
+  background-color: #fcf5ee;
+  border-color: #fbd8b4;
+}
+.checkoutForm__payment {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.checkoutForm__right {
+  flex: 1;
+  min-width: 300px;
+}
+.checkoutForm__card {
+  background: white;
+  padding: 20px;
+  border: 1px solid #d5d9d9;
+  border-radius: 8px;
+  position: sticky;
+  top: 20px;
+}
+.checkoutForm__submitBtn {
+  width: 100%;
+  background-color: #ffd814;
+  border: 1px solid #fcd200;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.checkoutForm__row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin: 8px 0;
+}
+.checkoutForm__row.discount { color: #b12704; }
+.checkoutForm__row.total {
+  font-size: 16px;
+  font-weight: bold;
+  color: #b12704;
+}
+@media (max-width: 800px) {
+  .checkoutForm__container { flex-direction: column; }
+  .checkoutForm__grid { grid-template-columns: 1fr; }
+  .checkoutForm__inputGroup.fullWidth { grid-column: span 1; }
+}

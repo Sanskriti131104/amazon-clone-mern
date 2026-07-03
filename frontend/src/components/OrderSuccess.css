@@ -1,0 +1,92 @@
+/* frontend/src/components/OrderSuccess.css */
+.orderSuccess {
+  background-color: #eaeded;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.orderSuccess__card {
+  background-color: #ffffff;
+  border: 1px solid #d5d9d9;
+  border-radius: 8px;
+  padding: 40px;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.orderSuccess__iconCircle {
+  width: 60px;
+  height: 60px;
+  background-color: #e7f4e4;
+  border: 2px solid #007600;
+  border-radius: 50%;
+  color: #007600;
+  font-size: 32px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px auto;
+}
+
+.orderSuccess__thankYou {
+  font-size: 22px;
+  color: #007600;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.orderSuccess__subtext {
+  font-size: 14px;
+  color: #565959;
+  margin-bottom: 25px;
+}
+
+.orderSuccess__detailsBox {
+  background-color: #f7f7f7;
+  border: 1px solid #e7e7e7;
+  border-radius: 4px;
+  padding: 15px;
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.orderSuccess__orderIdLabel {
+  color: #565959;
+}
+
+.orderSuccess__orderIdNumber {
+  color: #0f1111;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.orderSuccess__shippingPrompt {
+  font-size: 13px;
+  color: #565959;
+  margin-bottom: 30px;
+  line-height: 1.4;
+}
+
+.orderSuccess__shopBtn {
+  display: inline-block;
+  background-color: #ffd814;
+  border: 1px solid #fcd200;
+  color: #0f1111;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.orderSuccess__shopBtn:hover {
+  background-color: #f7ca00;
+}

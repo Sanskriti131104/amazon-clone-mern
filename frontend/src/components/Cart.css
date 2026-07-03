@@ -1,0 +1,137 @@
+/* frontend/src/components/Cart.css */
+.cart {
+  padding: 20px;
+  background-color: #eaeded;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.cart__container {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+/* LEFT MAIN ELEMENT */
+.cart__left {
+  flex: 3;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 4px;
+}
+
+.cart__header {
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.cart__header h1 {
+  font-size: 28px;
+  font-weight: 400;
+  margin: 0;
+  color: #0f1111;
+}
+
+.cart__priceHeader {
+  font-size: 14px;
+  color: #565959;
+}
+
+.cart__itemsList {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart__footerSubtotal {
+  text-align: right;
+  padding-top: 15px;
+  font-size: 18px;
+  color: #0f1111;
+}
+
+/* RIGHT MAIN SIDEBAR ELEMENT */
+.cart__right {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* EMPTY STATE UI WRAPPERS */
+.cart__emptyState {
+  max-width: 1100px;
+  margin: 20px auto;
+}
+
+.cart__emptyCard {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 30px;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.cart__emptyImageContainer {
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.cart__emptyImageContainer img {
+  width: 100%;
+  height: auto;
+}
+
+.cart__emptyDetails h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #0f1111;
+}
+
+.cart__emptyDetails p {
+  font-size: 14px;
+  color: #565959;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.cart__continueBtn {
+  display: inline-block;
+  background-color: #ffd814;
+  border: 1px solid #fcd200;
+  color: #0f1111;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  text-decoration: none;
+  box-shadow: 0 2px 5px rgba(213,217,217,.5);
+}
+
+.cart__continueBtn:hover {
+  background-color: #f7ca00;
+}
+
+/* MATRIX BREAKPOINTS FOR FLEXIBILITY CONTROL */
+@media (max-width: 992px) {
+  .cart__container {
+    flex-direction: column;
+  }
+  .cart__right {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .cart__emptyCard {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+  .cart__emptyImageContainer {
+    width: 180px;
+  }
+}
